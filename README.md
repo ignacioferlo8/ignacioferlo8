@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Nacho 👋
 
-<!--
-**ignacioferlo8/ignacioferlo8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a high school student in my last year, planning to study Electrical Engineering.
+I've been learning to code on my own and I'm interested in how software meets hardware —
+from low-level systems to artificial intelligence.
 
-Here are some ideas to get you started:
+## 🛠️ Languages I'm learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00427E?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML%2FCSS%2FJS-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+
+## 🚀 What I'm working on
+
+- Getting back into Python and exploring AI/ML
+- Building small projects in C and C++ to solidify the fundamentals
+- Learning in public — everything here is a work in progress
+
+## 📚 How I've been learning
+
+- *C* via [learn-c.org](https://www.learn-c.org)
+- *C++* via *A Tour of C++* by Bjarne Stroustrup
+- HTML, CSS, and JavaScript through self-study
+
+## 📫 Reach me
+- Email: ignacioferlo8@gmail.com
