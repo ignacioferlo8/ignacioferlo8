@@ -24,4 +24,4 @@ from low-level systems to artificial intelligence.
 - HTML, CSS, and JavaScript through self-study
 
 ## 📫 Reach me
-- Email: ignacioferlo8@gmail.com
+- Email: ignacioferlo@proton.me
